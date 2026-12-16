@@ -57,7 +57,7 @@ v0.2 -> Updated version with BLE Connectivity
 
 ## Features:
 
-### 35 buttons, 1 rotary encoder 
+### 39 buttons, 1 rotary encoder 
 
 ### Customisable Button mapping
 
