@@ -1,11 +1,11 @@
 # Docs
 
-# Tehc-Deck
+# tehc-deck
 
 ## Stack:
 
 - ESP32-S3 N16R8 dev-kit C board <-
-- 1.8 inch TFT SPI displa <-
+- 1.8 inch TFT SPI display <-
 - SD Card Adapter <-
 - UDA1334A I2S DAC Stereo Decoder Module <-
 - Li-ion battery charger and boost converter <-
@@ -37,7 +37,7 @@
 
 #### Journal App [planned]
 
-# Tehc-Keyb
+# tehc-keyb
 
 ## A BLE Keyboard
 
@@ -57,10 +57,10 @@ v0.2 -> Updated version with BLE Connectivity
 
 ## Features:
 
-### Good connectivity
+### 35 buttons, 1 rotary encoder 
 
 ### Customisable Button mapping
 
-### Low Latency over BLE (and ofc over I2C)
+### i2c and ble connectivity 
 
 ### 600 mAh battery -> around 10-14 hours of usage, 2 week idle.
